@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Copy Cat — YC S26 Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip to main content -->
+  <a href="#hero" class="skip-link">Skip to main content</a>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="nav-logo">
+        <span class="logo-text">Copy Cat</span>
+      </div>
+      <div class="nav-links">
+        <a href="#problem">Problem</a>
+        <a href="#product">Product</a>
+        <a href="#market">Market</a>
+        <a href="#traction">Traction</a>
+        <a href="#founder">Founder</a>
+      </div>
+      <div class="nav-badge">YC S26</div>
+      <button class="nav-hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-badge">Y Combinator · Summer 2026</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Making AI workflows</span>
+        <span class="hero-title-line highlight">as easy as copy & paste.</span>
+      </h1>
+      <p class="hero-subtitle">Copy Cat replaces the single-slot OS clipboard with 10 AI-powered slots — local, secure, and compliant. No data ever leaves the device.</p>
+
+      <div class="hero-stats">
+        <div class="stat-card stat-card--accent reveal">
+          <div class="stat-before">Current Workflow</div>
+          <div class="stat-number" data-target="60">0</div>
+          <div class="stat-unit">seconds</div>
+          <div class="stat-desc">Copy → Browser → Sign in → Prompt → Paste → Wait → Copy → Paste</div>
+        </div>
+        <div class="stat-arrow reveal">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <path d="M8 24H40M40 24L28 12M40 24L28 36" stroke="#FB651E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="stat-card stat-card--glow reveal">
+          <div class="stat-before">With Copy Cat</div>
+          <div class="stat-number stat-number--fast" data-target="2">&lt;2</div>
+          <div class="stat-unit">seconds</div>
+          <div class="stat-desc">Copy → Paste. That's it.</div>
+        </div>
+      </div>
+
+      <div class="hero-founder reveal">
+        <div class="founder-mini">
+          <div class="founder-mini-info">
+            <strong>Kristi Greenwald</strong>
+            <span>Solo Founder · Technical PM @ Microsoft Cloud & AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bg-glow"></div>
+  </section>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="section" id="problem">
+    <div class="container">
+      <div class="section-label reveal">The Problem</div>
+      <h2 class="section-title reveal">Billions of knowledge workers are <span class="highlight">locked out</span> of AI.</h2>
+      <p class="section-desc reveal">Lawyers, bankers, insurance underwriters, and healthcare admins are functionally banned from using ChatGPT, Claude, and Copilot for client data. Their IT departments block these tools because of HIPAA, attorney-client privilege, GLBA, and SOX exposure.</p>
+
+      <div class="workflow-compare reveal">
+        <div class="workflow-card workflow-card--old">
+          <h3 class="workflow-card-title">Today's AI Workflow</h3>
+          <div class="workflow-steps">
+            <div class="workflow-step"><span class="step-num">1</span> Copy text from document</div>
+            <div class="workflow-step"><span class="step-num">2</span> Open browser</div>
+            <div class="workflow-step"><span class="step-num">3</span> Sign into AI tool</div>
+            <div class="workflow-step"><span class="step-num">4</span> Type out prompt</div>
+            <div class="workflow-step"><span class="step-num">5</span> Paste content</div>
+            <div class="workflow-step"><span class="step-num">6</span> Wait for response</div>
+            <div class="workflow-step"><span class="step-num">7</span> Copy result</div>
+            <div class="workflow-step"><span class="step-num">8</span> Paste into destination</div>
+          </div>
+          <div class="workflow-time">~60+ seconds</div>
+          <div class="workflow-risk">⚠️ Data leaves the device</div>
+        </div>
+
+        <div class="workflow-vs">
+          <svg width="40" height="40" viewBox="0 0 40 40"><text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" fill="#FB651E" font-size="18" font-weight="700">VS</text></svg>
+        </div>
+
+        <div class="workflow-card workflow-card--new">
+          <h3 class="workflow-card-title">Copy Cat Workflow</h3>
+          <div class="workflow-steps">
+            <div class="workflow-step workflow-step--highlight"><span class="step-num step-num--accent">1</span> Copy text (Slot 2 = Summarize)</div>
+            <div class="workflow-step workflow-step--highlight"><span class="step-num step-num--accent">2</span> Paste summary</div>
+          </div>
+          <div class="workflow-time workflow-time--fast">&lt;2 seconds</div>
+          <div class="workflow-safe">🔒 Data never leaves the device</div>
+        </div>
+      </div>
+
+      <div class="blocked-industries reveal">
+        <h3 class="blocked-title">Industries Blocked from Cloud AI</h3>
+        <div class="blocked-grid">
+          <div class="blocked-item">
+            <span class="blocked-icon">⚖️</span>
+            <span class="blocked-name">Legal</span>
+            <span class="blocked-reason">Attorney-Client Privilege</span>
+          </div>
+          <div class="blocked-item">
+            <span class="blocked-icon">🏦</span>
+            <span class="blocked-name">Banking</span>
+            <span class="blocked-reason">GLBA / SOX</span>
+          </div>
+          <div class="blocked-item">
+            <span class="blocked-icon">🏥</span>
+            <span class="blocked-name">Healthcare</span>
+            <span class="blocked-reason">HIPAA</span>
+          </div>
+          <div class="blocked-item">
+            <span class="blocked-icon">🛡️</span>
+            <span class="blocked-name">Insurance</span>
+            <span class="blocked-reason">PII / PHI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT ===== -->
+  <section class="section section--alt" id="product">
+    <div class="container">
+      <div class="section-label reveal">The Product</div>
+      <h2 class="section-title reveal">An AI interaction layer that lives in your <span class="highlight">clipboard.</span></h2>
+      <p class="section-desc reveal">Replace your single-slot OS clipboard with 10 programmable slots. Each slot can hold raw text or be mapped to a local LLM action. No browser, no window switch, no prompt typing.</p>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">📋</div>
+          <h3 class="feature-title">10-Slot Clipboard</h3>
+          <p class="feature-desc">Replace the single OS clipboard slot with 10 independent slots. Copy and paste without losing context.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🤖</div>
+          <h3 class="feature-title">AI Action Mapping</h3>
+          <p class="feature-desc">"Slot 2 = Summarize" · "Slot 4 = Redline Contract" · "Slot 7 = Draft Response in Firm Voice"</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🔒</div>
+          <h3 class="feature-title">100% Local</h3>
+          <p class="feature-desc">Runs entirely on-device using Ollama + Gemma 4. Zero data sent to any third-party server. Ever.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">💻</div>
+          <h3 class="feature-title">Cross-Platform</h3>
+          <p class="feature-desc">Built with Rust + Tauri 2.0 for near-zero latency on macOS, Windows, and Linux.</p>
+        </div>
+      </div>
+
+      <div class="slot-demo reveal">
+        <h3 class="slot-demo-title">How Slots Work</h3>
+        <div class="slot-grid">
+          <div class="slot" data-slot="1"><span class="slot-num">1</span><span class="slot-label">Raw Text</span></div>
+          <div class="slot slot--active" data-slot="2"><span class="slot-num">2</span><span class="slot-label">✨ Summarize</span></div>
+          <div class="slot" data-slot="3"><span class="slot-num">3</span><span class="slot-label">Raw Text</span></div>
+          <div class="slot slot--active" data-slot="4"><span class="slot-num">4</span><span class="slot-label">✨ Redline Contract</span></div>
+          <div class="slot" data-slot="5"><span class="slot-num">5</span><span class="slot-label">Raw Text</span></div>
+          <div class="slot" data-slot="6"><span class="slot-num">6</span><span class="slot-label">Raw Text</span></div>
+          <div class="slot slot--active" data-slot="7"><span class="slot-num">7</span><span class="slot-label">✨ Firm Voice</span></div>
+          <div class="slot" data-slot="8"><span class="slot-num">8</span><span class="slot-label">Raw Text</span></div>
+          <div class="slot slot--active" data-slot="9"><span class="slot-num">9</span><span class="slot-label">✨ Email Edit</span></div>
+          <div class="slot" data-slot="10"><span class="slot-num">10</span><span class="slot-label">Raw Text</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARKET ===== -->
+  <section class="section" id="market">
+    <div class="container">
+      <div class="section-label reveal">Market Opportunity</div>
+      <h2 class="section-title reveal">A <span class="highlight">$1.59T</span> combined addressable market.</h2>
+
+      <div class="market-grid">
+        <!-- B2C -->
+        <div class="market-card reveal">
+          <div class="market-card-header">
+            <h3>B2C — AI Power Users</h3>
+            <div class="market-price">$25<span>/mo</span></div>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-tam-b2c"></canvas>
+          </div>
+          <div class="market-legend">
+            <div class="legend-item"><span class="legend-dot" style="background:#FB651E"></span> TAM: $690B</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#FF8A4C"></span> SAM: $45B</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#FFB380"></span> SOM: $450M</div>
+          </div>
+          <p class="market-desc">2.3B monthly AI users globally. Capture 0.5% of paying subscribers = 230M MRR. Plus marketplace revenue from community-posted AI action packs.</p>
+        </div>
+
+        <!-- B2B -->
+        <div class="market-card reveal">
+          <div class="market-card-header">
+            <h3>B2B — Enterprise Knowledge Workers</h3>
+            <div class="market-price">$75<span>/mo</span></div>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-tam-b2b"></canvas>
+          </div>
+          <div class="market-legend">
+            <div class="legend-item"><span class="legend-dot" style="background:#FB651E"></span> TAM: $900B</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#FF8A4C"></span> SAM: $72B</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#FFB380"></span> SOM: $1.8B</div>
+          </div>
+          <p class="market-desc">1B+ knowledge workers. 80M in high-compliance industries (Law/Finance). 2.5% capture over 5 years.</p>
+        </div>
+      </div>
+
+      <!-- Margin Advantage -->
+      <div class="margin-section reveal">
+        <h3 class="margin-title">Cost Structure Advantage</h3>
+        <p class="margin-desc">Cloud-dependent competitors pay ~$0.23 of every $1.00 back to OpenAI or Azure. Copy Cat runs models on user hardware — near-zero inference cost.</p>
+        <div class="chart-container chart-container--wide">
+          <canvas id="chart-margins"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRACTION ===== -->
+  <section class="section section--alt" id="traction">
+    <div class="container">
+      <div class="section-label reveal">Traction & Progress</div>
+      <h2 class="section-title reveal">From concept to <span class="highlight">functional MVP</span> in 7 days.</h2>
+      <p class="section-desc reveal">30 days of full-time development. 12 beta users across finance, legal, healthcare, and tech. Tight feedback loop driving V2 AI Actions layer.</p>
+
+      <div class="traction-grid">
+        <div class="traction-chart reveal">
+          <h3>Beta Users by Industry</h3>
+          <div class="chart-container">
+            <canvas id="chart-beta"></canvas>
+          </div>
+        </div>
+
+        <div class="traction-timeline reveal">
+          <h3>30-Day Sprint</h3>
+          <div class="timeline">
+            <div class="timeline-item timeline-item--done">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-date">Day 1–7</div>
+                <div class="timeline-title">Concept → MVP</div>
+                <div class="timeline-desc">Core multi-slot clipboard built and functional</div>
+              </div>
+            </div>
+            <div class="timeline-item timeline-item--done">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-date">Day 8–14</div>
+                <div class="timeline-title">Landing Page + Beta Launch</div>
+                <div class="timeline-desc">Live page, 12 beta testers onboarded</div>
+              </div>
+            </div>
+            <div class="timeline-item timeline-item--done">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-date">Day 15–25</div>
+                <div class="timeline-title">User Testing & UX Refinement</div>
+                <div class="timeline-desc">Tight feedback loop from beta users</div>
+              </div>
+            </div>
+            <div class="timeline-item timeline-item--active">
+              <div class="timeline-marker"></div>
+              <div class="timeline-content">
+                <div class="timeline-date">Day 26–30</div>
+                <div class="timeline-title">V2 AI Actions Layer</div>
+                <div class="timeline-desc">Mapping local LLMs to keyboard shortcuts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="beta-quotes reveal">
+        <div class="quote-card">
+          <div class="quote-stat">12</div>
+          <div class="quote-label">Private Beta Users</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-stat">7</div>
+          <div class="quote-label">Industries Represented</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-stat">30x</div>
+          <div class="quote-label">Faster than Cloud AI</div>
+        </div>
+        <div class="quote-card">
+          <div class="quote-stat">0</div>
+          <div class="quote-label">Bytes Sent to Cloud</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPETITION ===== -->
+  <section class="section" id="competition">
+    <div class="container">
+      <div class="section-label reveal">Competitive Landscape</div>
+      <h2 class="section-title reveal">The only tool that's both <span class="highlight">powerful and compliant.</span></h2>
+      <p class="section-desc reveal">Generalist tools are too broad and cloud-dependent. Legal incumbents are too siloed. Copy Cat is the first AI productivity tool that can pass enterprise IT review at a law firm or bank.</p>
+
+      <div class="competition-wrapper reveal">
+        <div class="chart-container chart-container--quad">
+          <canvas id="chart-competition"></canvas>
+        </div>
+        <div class="competition-legend">
+          <div class="comp-item comp-item--hero">
+            <span class="comp-dot" style="background:#FB651E"></span>
+            <strong>Copy Cat</strong> — High compliance, high AI capability
+          </div>
+          <div class="comp-item">
+            <span class="comp-dot" style="background:#666"></span>
+            <strong>Raycast / Alfred</strong> — Low compliance, moderate AI
+          </div>
+          <div class="comp-item">
+            <span class="comp-dot" style="background:#888"></span>
+            <strong>ChatGPT / Claude</strong> — Zero compliance, high AI
+          </div>
+          <div class="comp-item">
+            <span class="comp-dot" style="background:#aaa"></span>
+            <strong>Clio / Legal Tools</strong> — Moderate compliance, low AI
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH STACK ===== -->
+  <section class="section section--alt" id="techstack">
+    <div class="container">
+      <div class="section-label reveal">Tech Stack</div>
+      <h2 class="section-title reveal">Built for <span class="highlight">speed, security,</span> and portability.</h2>
+
+      <div class="stack-diagram reveal">
+        <div class="stack-layer stack-layer--top">
+          <div class="stack-box stack-box--ui">
+            <div class="stack-box-title">Frontend</div>
+            <div class="stack-box-tech">React · Tailwind CSS</div>
+          </div>
+        </div>
+        <div class="stack-connector">
+          <svg width="2" height="40"><line x1="1" y1="0" x2="1" y2="40" stroke="#FB651E" stroke-width="2" stroke-dasharray="4,4"/></svg>
+        </div>
+        <div class="stack-layer">
+          <div class="stack-box stack-box--core">
+            <div class="stack-box-title">Application Shell</div>
+            <div class="stack-box-tech">Rust · Tauri 2.0</div>
+            <div class="stack-box-note">Near-zero latency, cross-platform</div>
+          </div>
+        </div>
+        <div class="stack-connector">
+          <svg width="2" height="40"><line x1="1" y1="0" x2="1" y2="40" stroke="#FB651E" stroke-width="2" stroke-dasharray="4,4"/></svg>
+        </div>
+        <div class="stack-layer">
+          <div class="stack-box stack-box--ai">
+            <div class="stack-box-title">AI Orchestration</div>
+            <div class="stack-box-tech">Ollama · Gemma 4</div>
+            <div class="stack-box-note">100% local inference</div>
+          </div>
+        </div>
+        <div class="stack-connector">
+          <svg width="2" height="40"><line x1="1" y1="0" x2="1" y2="40" stroke="#FB651E" stroke-width="2" stroke-dasharray="4,4"/></svg>
+        </div>
+        <div class="stack-layer stack-layer--bottom">
+          <div class="stack-box stack-box--device">
+            <div class="stack-box-title">User Hardware</div>
+            <div class="stack-box-tech">macOS · Windows · Linux</div>
+            <div class="stack-box-badge">🔒 All data stays here</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack-tools reveal">
+        <h3>Development Tools</h3>
+        <div class="tools-grid">
+          <div class="tool-item">Google Antigravity</div>
+          <div class="tool-item">Claude Code</div>
+          <div class="tool-item">GitHub CLI</div>
+          <div class="tool-item">Supabase</div>
+          <div class="tool-item">Vercel</div>
+          <div class="tool-item">Google Stitch</div>
+          <div class="tool-item">Claude Design</div>
+          <div class="tool-item">Lovable.ai</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOUNDER ===== -->
+  <section class="section" id="founder">
+    <div class="container">
+      <div class="section-label reveal">Founder</div>
+      <h2 class="section-title reveal">Built by someone who's been on <span class="highlight">both sides</span> of the compliance wall.</h2>
+
+      <div class="founder-grid">
+        <div class="founder-bio reveal">
+          <h3 class="founder-name">Kristi Greenwald</h3>
+          <p class="founder-role">Solo Founder & CEO</p>
+
+          <div class="founder-experience">
+            <div class="exp-item">
+              <div class="exp-icon">🏢</div>
+              <div class="exp-content">
+                <strong>Technical PM — Microsoft Cloud & AI</strong>
+                <p>Built and shipped enterprise-grade AI-first applications. Taught AI courses internally.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <div class="exp-icon">🔍</div>
+              <div class="exp-content">
+                <strong>IT Auditor — SOC/SOX at McKesson</strong>
+                <p>Was the person blocking applications. Knows exactly what it takes to pass enterprise IT review.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <div class="exp-icon">⚖️</div>
+              <div class="exp-content">
+                <strong>Data Breach Attorney</strong>
+                <p>Represented companies like Starbucks and Meta. First-hand experience with HIPAA/PII consequences.</p>
+              </div>
+            </div>
+            <div class="exp-item">
+              <div class="exp-icon">👩‍💻</div>
+              <div class="exp-content">
+                <strong>Women in Tech Leader</strong>
+                <p>Leader of a major Women in Tech organization and several tech communities totaling 1,000s of members.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="founder-sidebar reveal">
+          <div class="sidebar-card">
+            <h4>Why Solo?</h4>
+            <p>Executing solo through YC. Will hire senior engineers from option pool rather than dilute on an unproven co-founder. Microsoft network provides on-demand access to senior AI engineers and security architects.</p>
+          </div>
+
+          <div class="sidebar-card">
+            <h4>📍 Columbus, OH → SF for YC</h4>
+            <p><strong>Strategic advantages:</strong></p>
+            <ul>
+              <li>Direct access to enterprise buyers (Nationwide, JPMorgan Chase, Huntington, Cardinal Health)</li>
+              <li>Capital efficiency — fraction of SF burn rate</li>
+              <li>Deep local network of advisors, mentors, and beta testers already in target industries</li>
+            </ul>
+          </div>
+
+          <div class="sidebar-card sidebar-card--equity">
+            <h4>Equity Structure</h4>
+            <div class="equity-bar">
+              <div class="equity-segment equity-segment--founder" style="width:85%">
+                <span>85% Founder</span>
+              </div>
+              <div class="equity-segment equity-segment--pool" style="width:15%">
+                <span>15% Pool</span>
+              </div>
+            </div>
+            <p class="equity-note">Delaware C-Corp. 15% option pool for senior engineering and enterprise sales hires.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OTHER IDEAS ===== -->
+  <section class="section section--alt" id="ideas">
+    <div class="container">
+      <div class="section-label reveal">Other Ideas Considered</div>
+      <h2 class="section-title reveal">Other problems I'm <span class="highlight">passionate about</span> solving.</h2>
+
+      <div class="ideas-grid">
+        <div class="idea-card reveal">
+          <div class="idea-icon">📝</div>
+          <h3>Skill Stamp</h3>
+          <p>AI-powered career platform generating hyper-tailored resumes and cover letters by cross-referencing experience with job descriptions.</p>
+          <span class="idea-link">SkillStamp.ai</span>
+        </div>
+        <div class="idea-card reveal">
+          <div class="idea-icon">🤱</div>
+          <h3>Digital Doula</h3>
+          <p>Maternal health platform providing affordable, AI-driven birth guidance and personalized support to improve outcomes.</p>
+        </div>
+        <div class="idea-card reveal">
+          <div class="idea-icon">🧬</div>
+          <h3>Health Helix</h3>
+          <p>Centralized health intelligence app democratizing access to complex medical data using 23andMe/Ancestry results.</p>
+        </div>
+        <div class="idea-card reveal">
+          <div class="idea-icon">🏠</div>
+          <h3>Shelter Connect</h3>
+          <p>Resource management platform bridging vulnerable populations and non-profits with real-time shelter and services data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-text">Copy Cat</span>
+          <span class="footer-tagline">Making AI workflows as easy as copy and paste.</span>
+        </div>
+        <div class="footer-yc">
+          <div class="yc-badge-large">
+            <span class="yc-y">Y</span>
+            <span class="yc-text">Combinator<br>Summer 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
